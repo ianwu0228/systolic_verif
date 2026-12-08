@@ -1,0 +1,14 @@
+{
+  "i_rows": 64,
+  "w_rows": 64,
+  "w_cols": 64,
+  "i_offset": 0,
+  "w_offset": 0,
+  "psum_offset": 0,
+  "relu": 0,
+  "input_words": 1024,
+  "weight_words": 1024,
+  "output_words": 1024,
+  "memory_depth": 1024,
+  "golden_source": "C++ multiply_tiled; optional final ReLU in adapter"
+}

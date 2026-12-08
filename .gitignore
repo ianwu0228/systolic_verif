@@ -1,0 +1,12 @@
+postapr/build/
+postapr/runs/
+postapr/reports/
+postapr/sdf/
+postapr/golden/model
+**/__pycache__/
+*.pyc
+*.vcd
+*.fsdb
+*.sdf
+*.vdb/
+*.log
